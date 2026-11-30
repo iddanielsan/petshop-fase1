@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início | Pata &amp; Companhia</title>
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script defer src="js/carrossel.js"></script>
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="barra wrap">
+      <a class="marca" href="index.html">Pata &amp; Companhia</a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="contato.html">Contato</a>
+        <a href="agenda.html" class="botao">Agendar</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="wrap" tabindex="-1">
+    <h1 class="visually-hidden">Pata &amp; Companhia Petshop</h1>
+    <section id="destaque" class="hero carousel slide" aria-label="Destaques do petshop">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="painel">
+            <div class="chamada">
+              <span class="chapeu">Petshop</span>
+              <h2>Cuidados para o seu pet</h2>
+              <p>Escolha banho ou tosa e marque o horário. Você pode trazer seu cão ou pedir que a gente o busque.</p>
+              <a class="botao" href="agenda.html">Agendar um serviço</a>
+            </div>
+            <img src="imagens/filhotes.jpg" alt="Dois filhotes de pelagem dourada sentados na grama.">
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="painel">
+            <div class="chamada">
+              <span class="chapeu">Acessórios</span>
+              <h2>Hora do descanso</h2>
+              <p>Conheça a cama acolchoada e os brinquedos do nosso catálogo.</p>
+              <a class="botao" href="produtos.html#acessorios">Ver acessórios</a>
+            </div>
+            <img src="imagens/cama.jpg" alt="Cão de pequeno porte descansando em uma cama com bordas acolchoadas.">
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="painel">
+            <div class="chamada">
+              <span class="chapeu">Alimentação</span>
+              <h2>Ração para cada pote</h2>
+              <p>Compare as opções de ração seca para cães e gatos adultos em embalagens de 1 kg.</p>
+              <a class="botao" href="produtos.html#racoes">Ver rações</a>
+            </div>
+            <img src="imagens/racao-caes.jpg" alt="Porção de grãos de ração seca para cães.">
+          </div>
+        </div>
+      </div>
+      <div class="controle">
+        <span id="posicao" aria-live="polite">Destaque 1 de 3</span>
+        <button id="anterior" type="button" aria-label="Destaque anterior">←</button>
+        <button id="proximo" type="button" aria-label="Próximo destaque">→</button>
+        <button id="alternar" type="button">Reproduzir</button>
+      </div>
+    </section>
+    <section class="bloco">
+      <h2>Explore o catálogo</h2>
+      <div class="grade">
+        <a class="categoria cartao" href="produtos.html#acessorios"><span>Acessórios</span>Para brincar e descansar →</a>
+        <a class="categoria cartao" href="produtos.html#racoes"><span>Rações</span>Alimentação para cães e gatos →</a>
+        <a class="categoria cartao" href="produtos.html#higiene"><span>Higiene e limpeza</span>Para cuidar da caixa de areia →</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Pata &amp; Companhia Petshop</strong></p>
+      <nav class="acoes" aria-label="Rodapé">
+        <a href="produtos.html">Produtos</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="agenda.html">Agendamento</a>
+        <a href="contato.html">Contato e horários</a>
+        <a href="creditos.html">Créditos das fotos</a>
+      </nav>
+      <p>Contato demonstrativo: contato@pataecompanhia.example</p>
+      <small>© 2026 Daniel Santos Lima · Fundamentos de Sistemas Web · Petshop fictício</small>
+    </div>
+  </footer>
+</body>
+</html>

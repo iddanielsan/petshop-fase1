@@ -1,0 +1,70 @@
+/* Cores e tipografia compartilhadas pelo catálogo e pela agenda. */
+:root {
+  --papel: #fcfaf4;
+  --tinta: #173a30;
+  --verde: #1f5444;
+  --linha: #d5dbcc;
+  --menta: #e5eddd;
+}
+* { box-sizing: border-box; }
+body { background: var(--papel); color: var(--tinta); font-family: "Avenir Next", system-ui, sans-serif; }
+h1, h2, h3, .marca { font-family: Georgia, serif; font-weight: 500; line-height: 1.08; }
+h1 { font-size: clamp(2.7rem, 5vw, 4.8rem); margin: 0 0 1rem; letter-spacing: -.045em; }
+h2 { font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 1.15rem; letter-spacing: -.035em; }
+h3 { font-size: 1.55rem; }
+a { color: var(--verde); text-underline-offset: .24em; }
+a:hover { color: #0a382c; }
+:focus-visible { outline: 3px solid #a33c12 !important; outline-offset: 4px; }
+.wrap { width: min(1160px, 92%); margin-inline: auto; }
+header { border-bottom: 1px solid var(--linha); }
+.barra, .menu, .acoes, .controle { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.barra { justify-content: space-between; padding-block: 1rem; }
+.marca { font-size: 1.85rem; font-weight: bold; text-decoration: none; letter-spacing: -.055em; }
+.menu { gap: clamp(.7rem, 2.8vw, 2rem); }
+.menu a { font-weight: 600; text-decoration: none; }
+.menu a[aria-current], .menu a:hover { text-decoration: underline; }
+.botao, .menu .botao { display: inline-block; border: 1px solid var(--verde); background: var(--verde); color: white; padding: .67rem 1.25rem; border-radius: 2rem; font-weight: 600; text-decoration: none; }
+.botao:hover { color: white; background: #123d30; }
+main { padding-block: clamp(2rem, 5vw, 4rem); }
+.hero { background: var(--menta); border-radius: 1.8rem; overflow: hidden; }
+.painel { display: grid; grid-template-columns: 1fr 1fr; min-height: 390px; }
+.chamada { padding: clamp(1.6rem, 4vw, 3.8rem); align-self: center; }
+.chamada p { max-width: 37ch; margin: 1rem 0 1.5rem; }
+.painel img { width: 100%; height: 100%; max-height: 480px; object-fit: cover; }
+.chapeu { display: block; font-weight: 700; font-size: .76rem; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 1rem; }
+.controle { padding: .7rem 1.2rem; background: #d5e2cb; justify-content: flex-end; }
+.controle button, .filtros a { background: var(--papel); color: var(--tinta); border: 1px solid #748e79; border-radius: 2rem; padding: .42rem .85rem; }
+.bloco { margin-top: 3rem; }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 1.2rem; }
+.cartao, fieldset, .resumo { padding: 1.45rem; background: #fff; border: 1px solid var(--linha); border-radius: 1rem; }
+.cartao img { width: 100%; height: 190px; object-fit: contain; background: #f7f6ef; border-radius: .7rem; margin-bottom: 1rem; }
+.categoria { display: block; border-top: 3px solid #9bb78c; text-decoration: none; }
+.categoria span { display: block; font-family: Georgia, serif; font-size: 1.7rem; margin-bottom: .4rem; }
+.filtros { display: flex; flex-wrap: wrap; gap: .6rem; }
+.filtros a { text-decoration: none; }
+.valor { font-size: 1.18rem; font-weight: 700; }
+fieldset { margin: 1.3rem 0; }
+legend { float: none; width: auto; font-family: Georgia, serif; font-size: 1.65rem; padding: 0 .3rem; }
+.campos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+label { font-weight: 600; }
+label input, label select { margin-top: .3rem; }
+input[type=radio], input[type=checkbox] { accent-color: var(--verde); }
+.opcoes { display: flex; flex-wrap: wrap; gap: 1rem; }
+form, .resumo { max-width: 830px; }
+.resumo { background: var(--menta); }
+[hidden] { display: none !important; }
+footer { background: var(--tinta); color: white; padding: 1.7rem 0; }
+footer a { color: white; }
+footer a:hover { color: #e1f4d4; }
+footer p { margin: .45rem 0; }
+@media (max-width: 720px) {
+  .painel, .campos { grid-template-columns: 1fr; }
+  .painel img { height: 215px; }
+  .menu { gap: .7rem; font-size: .92rem; }
+  .barra { gap: .7rem; }
+  .chamada { min-height: 270px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
+.chamada h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); line-height: .98; }
